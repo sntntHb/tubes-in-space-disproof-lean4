@@ -1,5 +1,7 @@
 # FORM-21125: Disproof of O'Rourke's 2D "Tubes in Space" Conjecture (CCCG 2017 / CCCG 2018)
 
+[![unsolved-science PR #4863](https://img.shields.io/badge/unsolved--science-PR%20%234863-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4863)
+
 Standalone, `Init`-only Lean 4 (`v4.36.0`) formalization and independent Python verification resolving the 2D conjecture and 3D $n \in \{1, 2\}$ observations from Joseph O'Rourke's **"Tubes in Space"** in *Open Problems from CCCG 2017* (Proceedings of the 30th Annual Canadian Conference on Computational Geometry, CCCG 2018, pp. 149–151; problem on p. 150).
 
 ## Main Results Formalized in `TubesInSpace.lean`
