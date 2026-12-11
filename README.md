@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4863](https://img.shields.io/badge/unsolved--science-PR%20%234863-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4863)
 [![Verify Lean 4](https://github.com/sntntHb/tubes-in-space-disproof-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/tubes-in-space-disproof-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076012.svg)](https://doi.org/10.5281/zenodo.25076012)
 
 Standalone, `Init`-only Lean 4 (`v4.36.0`) formalization and independent Python verification resolving the 2D conjecture and 3D $n \in \{1, 2\}$ observations from Joseph O'Rourke's **"Tubes in Space"** in *Open Problems from CCCG 2017* (Proceedings of the 30th Annual Canadian Conference on Computational Geometry, CCCG 2018, pp. 149–151; problem on p. 150).
 
