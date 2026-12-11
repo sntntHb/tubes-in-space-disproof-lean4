@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-21125: Disproof of O'Rourke's 2D \"Tubes in Space\" Conjecture (CCCG 2017 / CCCG 2018)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/tubes-in-space-disproof-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
